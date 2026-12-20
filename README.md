@@ -10,7 +10,7 @@
 
 I'm a Software Engineering student at Universiti Kuala Lumpur (CGPA 3.48, Dean's List 3 times) and a freelance developer under **Danial Labs**. I build full-stack products, ship them to my own server and keep them running.
 
-**Looking for a 4-month software engineering internship from March 2027.**
+**Available for freelance work, and for a 4-month software engineering internship from March 2027.**
 
 <p align="center"><img src="assets/stack.png" alt="TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Supabase, Redis, PostGIS, pgvector, Docker, GitHub Actions, Coolify, Linux, Claude API" width="100%"></p>
 
